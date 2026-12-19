@@ -6,7 +6,7 @@ export default function Home() {
  
   return (
     
-    <div>Home
+    <div>this is home page
     <button onClick={()=>nav("/about")}>About</button>
     <button onClick={()=>nav("/product")}>Product</button>
     <button onClick={()=>nav("/state")}>State</button>
